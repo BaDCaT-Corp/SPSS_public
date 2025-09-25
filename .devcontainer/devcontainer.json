@@ -1,0 +1,19 @@
+{
+  "name": "SPSS Dev",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.11"
+    },
+    "ghcr.io/devcontainers/features/r:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "frankhst.vscode-spss-syntax",   // подсветка SPSS
+        "ms-python.python",              // Python API для SPSS
+        "Ikuyadeu.r"                     // если работаешь с R
+      ]
+    }
+  }
+}
